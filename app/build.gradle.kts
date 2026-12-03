@@ -47,6 +47,7 @@ dependencies {
     implementation(libs.navigation.compose)
     implementation(libs.retrofit.serialization)
     implementation(libs.kotlinx.serialization.json)
+    implementation(libs.compose.material.icons.extended)
     implementation(libs.okhttp)
     implementation(libs.okhttp.logging)
 
